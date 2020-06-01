@@ -40,5 +40,5 @@ A debugfile can only be created properly, if you close KeePass manually.
 If KeePass crashes, you can create a debugfile only using a startup parameter.\
 Examples:\
 `KeePass.exe -debugautosave`\
-`KeePass.exe -debugplugin:pecalc,plugin2 -debugautosave`\
+`KeePass.exe -debugplugin:pedcalc,plugin2 -debugautosave`\
 `KeePass.exe -debugplugin:all -debugautosave`
